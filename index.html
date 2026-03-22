@@ -1,0 +1,251 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>NovaDark</title>
+    <link rel="stylesheet" href="style.css" />
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link
+        href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,300;0,400;0,600;1,300&family=Syne:wght@400;700;800&display=swap"
+        rel="stylesheet">
+</head>
+
+<body>
+    <!--Cursor luz-->
+    <div class="spotlight" id="spotlight"></div>
+
+    <!--luz defundo cursor-->
+    <div class="grain"></div>
+
+    <!------------------MENU NAV------------------>
+
+    <nav class="navbar" id="navbar">
+        <a href="#" class="nav-logo">NOVA<span>DARK</span></a>
+        <ul class="nav-links">
+            <li><a href="sobre">Sobre</a></li>
+            <li><a href="servicos">Serviços</a></li>
+            <li><a href="projetos">Projetos</a></li>
+            <li><a href="contato" class="nav-cta">Falar conosco</a></li>
+        </ul>
+
+        <button class="hamburger" id="hamburger" aria-label="Menu">
+            <span></span><span></span><span></span>
+        </button>
+    </nav>
+
+    <!------------------ HERO ------------------>
+
+    <section class="hero" id="hero">
+        <div class="hero-bg-lines">
+            <div class="h-line"></div>
+            <div class="h-line"></div>
+            <div class="h-line"></div>
+        </div>
+
+        <div class="hero-content">
+            <p class="hero-eyebrow gsap-fade">Estúdio de Design &amp; Tecnologia</p>
+            <h1 class="hero-title">
+                <span class="gsap-line">Criamos</span>
+                <span class="gsap-line italic">experiências</span>
+                <span class="gsap-line">que ficam.</span>
+            </h1>
+            <p class="hero-sub gsap-fade">
+                Identidade visual, interfaces e motion design para marcas que querem ser lembradas.
+            </p>
+            <div class="hero-actions gsap-fade">
+                <a href="#projetos" class="btn btn-primary">Ver projetos</a>
+                <a href="#sobre" class="btn btn-ghost">Quem somos →</a>
+            </div>
+        </div>
+
+        <div class="hero-badge gsap-fade">
+            <svg viewBox="0 0 100 100" class="badge-ring">
+                <path id="badgeCircle" d="M 50,50 m -37,0 a 37,37 0 1,1 74,0 a 37,37 0 1,1 -74,0" />
+                <text>
+                    <textPath href="#badgeCircle">
+                        ✦ DESIGN ✦ TECH ✦ BRAND ✦ MOTION
+                    </textPath>
+                </text>
+            </svg>
+            <div class="badge-arrow">↓</div>
+        </div>
+    </section>
+
+    <!------------------ SOBRE ------------------>
+    <section class="sobre" id="sobre">
+        <div class="container">
+            <div class="sobre-grid">
+                <div class="sobre-left">
+                    <span class="section-tag">// 001 — Sobre </span>
+                    <h2 class="section-title">Onde estética<br /><em>encontra</em> função.</h2>
+                </div>
+
+                <div class="sobre-right">
+                    <p class="sobre-text">Somos um estúdio obcecado por detalhes. Nossa abordagem combina rigor técnico
+                        com sensibilidade visual — cada pixel tem um propósito, cada interação conta uma história.</p>
+                    <div class="sobre-stats">
+                        <div class="stats">
+                            <span class="stat-num" data-val="48">0</span>
+                            <span class="stat-label">Projetos entregues</span>
+                        </div>
+
+                        <div class="stats">
+                            <span class="stat-num" data-val="12">0</span>
+                            <span class="stat-label">Países atendidos</span>
+                        </div>
+
+                        <div class="stats">
+                            <span class="stat-num" data-val="5">0</span>
+                            <span class="stat-label">Anos de estrada</span>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------------------ SERVIÇOS ------------------>
+    <section class="sevicos" id="servicos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// 002 — Serviços</span>
+                <h2 class="section-title">O que<em> fazemos</em></h2>
+            </div>
+
+            <div class="card-grid">
+
+                <div class="card" data-index="01">
+                    <div class="card-icon">◈</div>
+                    <h3 class="card-title">Branding &amp; Identidade</h3>
+                    <p class="card-desc">Criação de marcas com personalidade, desde o naming até o guia de identidade
+                        completo.</p>
+                    <span class="card-link">Saiba mais →</span>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="card" data-index="02">
+                    <div class="card-icon">◉</div>
+                    <h3 class="card-title">UI / UX Design</h3>
+                    <p class="card-desc">Interfaces intuitivas e esteticamente precisas para web e mobile, com foco em
+                        conversão.</p>
+                    <span class="card-link">Saiba mais →</span>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="card" data-index="03">
+                    <div class="card-icon">◇</div>
+                    <h3 class="card-title">Motion &amp; Animação</h3>
+                    <p class="card-desc">Animações que dão vida às marcas — vídeos institucionais, micro-interações e
+                        After Effects.</p>
+                    <span class="card-link">Saiba mais →</span>
+                    <div class="card-glow"></div>
+                </div>
+
+                <div class="card" data-index="04">
+                    <div class="card-icon">◆</div>
+                    <h3 class="card-title">Desenvolvimento Web</h3>
+                    <p class="card-desc">Sites e landing pages com código limpo, performático e animações que
+                        impressionam.</p>
+                    <span class="card-link">Saiba mais →</span>
+                    <div class="card-glow"></div>
+                </div>
+
+            </div>
+        </div>
+    </section>
+
+    <!------------------ PROJETOS ------------------>
+    <section class="projetos" id="projetos">
+        <div class="container">
+            <div class="section-header">
+                <span class="section-tag">// 003 — Projetos</span>
+                <h2 class="section-title">Trabalhos<em> recentes</em></h2>
+            </div>
+
+            <div class="projetos-list">
+
+                <div class="projeto-item">
+                    <div class="projeto-info">
+                        <span class="projeto-num">01</span>
+                        <div>
+                            <h3 class="projeto-nome">Aurëm Finance</h3>
+                            <p class="projeto-tipo">Branding · UI Design</p>
+                        </div>
+                    </div>
+                    <div class="projeto-preview" style="--c: #b8860b"></div>
+                    <span class="projeto-year">2026</span>
+                </div>
+
+                <div class="projeto-item">
+                    <div class="projeto-info">
+                        <span class="projeto-num">02</span>
+                        <div>
+                            <h3 class="projeto-nome">Void Architecture</h3>
+                            <p class="projeto-tipo">Website · Motion</p>
+                        </div>
+                    </div>
+                    <div class="projeto-preview" style="--c: #4a9eff"></div>
+                    <span class="projeto-year">2025</span>
+                </div>
+
+                <div class="projeto-item">
+                    <div class="projeto-info">
+                        <span class="projeto-num">03</span>
+                        <div>
+                            <h3 class="projeto-nome">Éclat Cosmetics</h3>
+                            <p class="projeto-tipo">Identidade · Embalagem</p>
+                        </div>
+                    </div>
+                    <div class="projeto-preview" style="--c: #e87f7f"></div>
+                    <span class="projeto-year">2025</span>
+                </div>
+
+                <div class="projeto-item">
+                    <div class="projeto-info">
+                        <span class="projeto-num">04</span>
+                        <div>
+                            <h3 class="projeto-nome">Nexus SaaS</h3>
+                            <p class="projeto-tipo">UI/UX · Dev Front-end</p>
+                        </div>
+                    </div>
+                    <div class="projeto-preview" style="--c: #7b68ee"></div>
+                    <span class="projeto-year">2026</span>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!------------------ CTA ------------------>
+    <section class="cta-section" id="contato">
+        <div class="container">
+            <div class="cta-inner">
+                <p class="cta-eyebrow">Pronto para começar?</p>
+                <h2 class="cta-title">Vamos criar algo <em>extraordinário</em> juntos.</h2>
+                <a href="" class="btn-cta">Iniciar um projeto</a>
+            </div>
+        </div>
+    </section>
+
+    <!------------------ FOOTER ------------------>
+    <footer class="footer">
+        <div class="container footer-inner">
+            <span class="nav-logo">NOVA<span>DARK</span></span>
+            <p class="footer-copy">© 2025 NovaDark Studio. Todos os direitos reservados.</p>
+            <div class="footer-socials">
+                <a href="#">Behance</a>
+                <a href="#">Linkedin</a>
+                <a href="#">Instagram</a>
+            </div>
+        </div>
+    </footer>
+
+    <!------------------ GSAP VIA CDN ------------------>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/gsap.min.js"></script>
+    <script src="https://cdnjs.cloudflare.com/ajax/libs/gsap/3.12.5/ScrollTrigger.min.js"></script>
+    <script src="script.js"></script>
+</body>
+
+</html>
